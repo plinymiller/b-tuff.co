@@ -86,6 +86,12 @@
   .logo { display: block; width: clamp(200px, 26vw, 360px); height: auto; }
   .subline { margin: 0; font-size: clamp(1rem, 1.5vw, 1.1rem); font-weight: 500; line-height: 1.3; color: #fff; }
   .subline span { margin: 0 0.45em; opacity: 0.7; }
+  .subline .subline-break { display: none; }
+  @media (max-width: 479px) {
+    .subline { display: flex; flex-wrap: wrap; }
+    .subline .subline-break { display: block; flex-basis: 100%; height: 0; }
+    .subline .subline-mid { display: none; }
+  }
   .subline a,
   .mark .subline a,
   .mark:hover .subline a,
@@ -200,7 +206,7 @@
 <header>
   <div class="mark" id="mark">
     <h1><img class="logo" src="btuff-logo-white.png" width="1185" height="138" alt="B-Tuff"></h1>
-    <p class="subline"><a href="/solutions/">Solutions</a> <span aria-hidden="true">|</span> <a href="/design/">Design</a> <span aria-hidden="true">|</span> <a href="/development/">Development</a></p>
+    <p class="subline"><a href="/solutions/">Solutions</a> <span aria-hidden="true">|</span> <a href="/design/">Design</a> <span class="subline-mid" aria-hidden="true">|</span><span class="subline-break" aria-hidden="true"></span> <a href="/development/">Development</a> <span aria-hidden="true">|</span> <a href="/apps/">Apps</a></p>
   </div>
   <nav class="site-nav" id="site-nav" aria-label="Site">
     <button type="button" class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="site-menu" aria-label="Open menu">
@@ -211,6 +217,7 @@
       <li><a href="/solutions/">Solutions</a></li>
       <li><a href="/design/">Design</a></li>
       <li><a href="/development/">Development</a></li>
+      <li><a href="/apps/">Apps</a></li>
       <li><a href="/contact/">Contact us</a></li>
     </ul>
   </nav>

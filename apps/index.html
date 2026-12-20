@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Apps | B-Tuff</title>
+<meta name="description" content="Software products from B-Tuff LLC: Prep4Me, a shelter-in-place planning app for iPhone and Android, and pmatch, a pickleball match-finding app coming in 2027.">
+<link rel="canonical" href="https://b-tuff.co/apps/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="author" content="B-Tuff LLC">
+<meta name="theme-color" content="#0a0d12">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="B-Tuff">
+<meta property="og:title" content="Apps | B-Tuff">
+<meta property="og:description" content="Software products from B-Tuff LLC: Prep4Me, a shelter-in-place planning app for iPhone and Android, and pmatch, a pickleball match-finding app coming in 2027.">
+<meta property="og:url" content="https://b-tuff.co/apps/">
+<meta property="og:image" content="https://b-tuff.co/btuff-og-1200x630.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="B-Tuff wordmark on a dark background, with the line Built around how you actually work.">
+<meta property="og:locale" content="en_US">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Apps | B-Tuff">
+<meta name="twitter:description" content="Software products from B-Tuff LLC: Prep4Me, a shelter-in-place planning app for iPhone and Android, and pmatch, a pickleball match-finding app coming in 2027.">
+<meta name="twitter:image" content="https://b-tuff.co/btuff-og-1200x630.png">
+<meta name="twitter:image:alt" content="B-Tuff wordmark on a dark background, with the line Built around how you actually work.">
+
+<meta name="apple-mobile-web-app-title" content="B-Tuff">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="stylesheet" href="/menu.css">
+
+<style>
+  * { box-sizing: border-box; }
+  html { height: 100%; }
+  body {
+    margin: 0;
+    min-height: 100vh;
+    min-height: 100dvh;
+    display: flex;
+    flex-direction: column;
+    background: #0A0D12 url("/btuff-hero-dark-1920x1080.jpg") center / cover no-repeat;
+    color: #fff;
+    font: 16px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+  img { max-width: 100%; height: auto; }
+  header {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 16px;
+    width: 100%;
+    padding: clamp(20px, 4vh, 40px) clamp(20px, 4vw, 48px) 8px;
+  }
+  .mark { display: flex; flex-direction: column; gap: 10px; align-items: flex-start; max-width: calc(100% - 60px); }
+  .logo-link { display: inline-block; line-height: 0; border-radius: 2px; }
+  .logo-link:focus-visible { outline: 2px solid #fff; outline-offset: 4px; }
+  .logo { display: block; width: clamp(200px, 26vw, 360px); height: auto; }
+  .actions { align-self: center; display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 8px; margin: 0 0 10px; width: 100%; max-width: 100%; }
+  .actions a { text-decoration: none; border-radius: 2px; padding: 8px 14px; letter-spacing: 0.08em; font-size: 0.8rem; line-height: 1.4; }
+  .book-btn, .pricing-btn, .login-btn { background: transparent; color: #fff; border: 1px solid rgba(255, 255, 255, 0.75); }
+  .book-btn:hover, .book-btn:focus-visible, .pricing-btn:hover, .pricing-btn:focus-visible, .login-btn:hover, .login-btn:focus-visible { background: rgba(255, 255, 255, 0.1); border-color: #fff; }
+  .actions .login-btn { flex: 0 0 auto; font: inherit; cursor: pointer; text-decoration: none; display: inline-block; border-radius: 2px; padding: 8px 14px; letter-spacing: 0.08em; font-size: 0.8rem; line-height: 1.4; }
+  .actions .login-btn:focus-visible { outline: 2px solid #fff; outline-offset: 3px; }
+  .actions a:focus-visible { outline: 2px solid #fff; outline-offset: 3px; }
+  footer { display: flex; flex-direction: column; align-items: center; justify-content: flex-end; gap: 4px; padding: 8px clamp(20px, 4vw, 48px) clamp(14px, 3vh, 28px); }
+  .offices { margin: 0; font-size: 0.72rem; letter-spacing: 0.05em; color: #8f8f94; text-align: center; }
+  .social { width: 100%; }
+  .social[hidden] { display: none; }
+  .social-list { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 2px 4px; }
+  .social-list a { display: inline-flex; align-items: center; justify-content: center; width: 44px; height: 44px; color: #fff; opacity: 0.82; border-radius: 50%; text-decoration: none; transition: opacity .2s ease, background-color .2s ease; }
+  .social-list a:hover { opacity: 1; background: rgba(255, 255, 255, 0.1); }
+  .social-list a:focus-visible { opacity: 1; outline: 2px solid #fff; outline-offset: 3px; }
+  .social-list svg { width: 22px; height: 22px; fill: currentColor; display: block; pointer-events: none; }
+  .social-list .noscript-label { font-size: 0.8rem; letter-spacing: 0.04em; }
+  .legal { margin: 0; font-size: 0.72rem; letter-spacing: 0.08em; text-align: center; }
+  .legal a { color: #a8a8ad; text-decoration: none; border-bottom: 1px solid transparent; padding-bottom: 1px; }
+  .legal a:hover, .legal a[aria-current="page"] { color: #fff; border-bottom-color: rgba(255, 255, 255, 0.6); }
+  .legal a:focus-visible { outline: 2px solid #fff; outline-offset: 4px; }
+  .pm-loc{white-space:nowrap}
+  @media (min-width: 800px) {
+    body { background-attachment: fixed; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .social-list a { transition: none; }
+  }
+
+    a.pm-btuff-company { display: inline-flex; align-items: center; gap: 0.28em; }
+    a.pm-btuff-company .btuff-logo { display: block; height: 0.475em; width: auto; }
+
+.legal .copy, .site-foot .copy { font: inherit; color: inherit; letter-spacing: inherit; white-space: nowrap; }
+
+  main { flex: 1 0 auto; width: 100%; padding: clamp(28px, 6vh, 64px) 0 0; }
+  .wrap { width: 100%; padding: 0 clamp(20px, 4vw, 48px); }
+  h1 { margin: 0 0 14px; font-size: clamp(1.7rem, 4vw, 2.25rem); font-weight: 600; letter-spacing: -0.02em; line-height: 1.15; }
+  .intro { padding-bottom: clamp(32px, 6vh, 60px); }
+  .intro p { margin: 0; max-width: 62ch; color: #e8e8ea; text-wrap: pretty; }
+  .band { border-top: 1px solid rgba(255, 255, 255, 0.18); padding: clamp(36px, 7vh, 72px) 0; }
+  .band-grid { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 24px clamp(32px, 6vw, 96px); align-items: start; }
+  .band h2 { margin: 0 0 10px; font-size: clamp(2rem, 4.4vw, 3rem); font-weight: 600; letter-spacing: -0.025em; line-height: 1.05; }
+  .band .meta { margin: 0; color: #a8a8ad; font-size: 1rem; line-height: 1.45; max-width: 30ch; }
+  .band .lead { margin: 0 0 12px; color: #fff; font-size: clamp(1.15rem, 1.8vw, 1.35rem); font-weight: 500; line-height: 1.35; }
+  .band p { color: #e8e8ea; }
+  .band .desc { margin: 0 0 22px; max-width: 58ch; text-wrap: pretty; }
+  .facts { list-style: none; margin: 0 0 26px; padding: 0; max-width: 58ch; border-top: 1px solid rgba(255, 255, 255, 0.1); }
+  .facts li { padding: 10px 0; border-bottom: 1px solid rgba(255, 255, 255, 0.1); color: #e8e8ea; }
+  .facts strong { color: #fff; font-weight: 600; }
+  .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
+  .bands-end { border-top: 1px solid rgba(255, 255, 255, 0.18); }
+  .band-logo { display: block; margin: 0 0 18px; }
+  .band-logo.logo-prep4me { width: 84px; height: auto; border-radius: 12px; }
+  .band-logo.logo-pmatch { width: 176px; height: auto; margin-bottom: 22px; }
+  .site-link { margin: 18px 0 0; font-size: 1.05rem; }
+  .site-link a { color: #fff; font-weight: 500; text-decoration: none; border-bottom: 1px solid rgba(255, 255, 255, 0.6); padding-bottom: 2px; }
+  .site-link a:hover { border-bottom-color: #fff; }
+  .site-link a:focus-visible { outline: 2px solid #fff; outline-offset: 4px; }
+  .site-link .ext { font-size: 0.9em; margin-left: 0.2em; }
+  .shots { list-style: none; margin: clamp(32px, 6vh, 56px) 0 0; padding: 0; display: flex; gap: clamp(16px, 2.4vw, 32px); }
+  .shots li { flex: 0 0 auto; width: clamp(180px, 19vw, 250px); margin: 0; }
+  .shots figure { margin: 0; }
+  .shots img { display: block; width: 100%; height: auto; border: 1px solid rgba(255, 255, 255, 0.22); border-radius: 14px; background: #0A0D12; }
+  .shots figcaption { margin: 10px 0 0; color: #a8a8ad; font-size: 0.9rem; line-height: 1.4; }
+  @media (max-width: 760px) {
+    .shots { overflow-x: auto; scroll-snap-type: x proximity; margin-left: calc(-1 * clamp(20px, 4vw, 48px)); margin-right: calc(-1 * clamp(20px, 4vw, 48px)); padding: 0 clamp(20px, 4vw, 48px) 6px; gap: 14px; }
+    .shots li { width: 200px; scroll-snap-align: start; }
+    .band-logo.logo-prep4me { width: 72px; }
+    .band-logo.logo-pmatch { width: 156px; }
+  }
+  @media (max-width: 760px) {
+    .band-grid { grid-template-columns: 1fr; gap: 18px; }
+    .band .meta { max-width: none; }
+  }
+</style>
+</head>
+<body>
+<header>
+  <div class="mark">
+    <a class="logo-link" href="/"><img class="logo" src="/btuff-logo-white.png" width="1185" height="138" alt="B-Tuff"></a>
+  </div>
+  <nav class="site-nav" id="site-nav" aria-label="Site">
+    <button type="button" class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="site-menu" aria-label="Open menu">
+      <span class="menu-bars" aria-hidden="true"></span>
+    </button>
+    <ul class="menu" id="site-menu">
+      <li><a href="/about/">About us</a></li>
+      <li><a href="/solutions/">Solutions</a></li>
+      <li><a href="/design/">Design</a></li>
+      <li><a href="/development/">Development</a></li>
+      <li><a href="/apps/" aria-current="page">Apps</a></li>
+      <li><a href="/contact/">Contact us</a></li>
+    </ul>
+  </nav>
+</header>
+<main id="apps">
+  <div class="wrap intro">
+    <h1>Apps</h1>
+    <p>Alongside our client work, B-Tuff LLC builds and looks after its own software products. Each one is focused on a single need. Two are in progress: Prep4Me and pmatch.</p>
+  </div>
+  <section class="band" aria-labelledby="prep4me-name">
+    <div class="wrap band-grid">
+      <div class="band-head">
+        <img class="band-logo logo-prep4me" src="/apps/assets/prep4me-logo.png" width="264" height="249" alt="Prep4Me logo">
+        <h2 id="prep4me-name">Prep4Me</h2>
+        <p class="meta">Shelter-in-place planning app<br>iPhone and Android &middot; Coming soon</p>
+        <p class="site-link"><a href="https://prep4me.app/">prep4me.app<span class="ext" aria-hidden="true">&nbsp;&rarr;</span></a></p>
+      </div>
+      <div class="band-body">
+        <p class="lead">A shelter-in-place plan for your own home.</p>
+        <p class="desc">Prep4Me walks your household through what to have on hand, what is missing, and how to reach each other if you need to stay put for days or weeks.</p>
+        <ul class="facts">
+          <li><strong>Sized to your household.</strong> Quantities scale with the people, pets and number of days you plan for.</li>
+          <li><strong>Have it, To buy, N/A.</strong> One list that tracks what you own and what to pick&nbsp;up.</li>
+          <li><strong>Works offline.</strong> Your plan lives on your phone and is there when the network is not.</li>
+          <li><strong>Private by design.</strong> No account, no ads, no&nbsp;tracking.</li>
+        </ul>
+      </div>
+    </div>
+    <div class="wrap">
+    <ul class="shots" aria-label="Prep4Me screens">
+      <li><figure><img src="/apps/assets/prep4me-home.webp" width="600" height="1333" alt="Prep4Me Home screen showing 36% readiness and progress by category" loading="lazy" decoding="async"><figcaption>Home: readiness by category</figcaption></figure></li>
+      <li><figure><img src="/apps/assets/prep4me-plan.webp" width="600" height="1333" alt="Prep4Me Plan screen with categories such as Power, Heat, Water, Food and Medical and Safety" loading="lazy" decoding="async"><figcaption>Plan: every category</figcaption></figure></li>
+      <li><figure><img src="/apps/assets/prep4me-to-buy.webp" width="600" height="1333" alt="Prep4Me To Buy screen with an estimated total, budget and items such as drinking water and shelf-stable meals" loading="lazy" decoding="async"><figcaption>To buy: list and budget</figcaption></figure></li>
+    </ul>
+    </div>
+  </section>
+  <section class="band" aria-labelledby="pmatch-name">
+    <div class="wrap band-grid">
+      <div class="band-head">
+        <img class="band-logo logo-pmatch" src="/apps/assets/pmatch-logo.svg" width="541" height="175" alt="">
+        <h2 id="pmatch-name" class="sr-only">pmatch</h2>
+        <p class="meta">Pickleball match-finding app<br>Coming in 2027</p>
+        <p class="site-link"><a href="https://pmatch.net/">pmatch.net<span class="ext" aria-hidden="true">&nbsp;&rarr;</span></a></p>
+      </div>
+      <div class="band-body">
+        <p class="lead">Find players at your level. Someone good to hit with.</p>
+        <p class="desc">pmatch helps pickleball players find someone to hit with at a similar level. We are starting in the DC area. Leave your email on pmatch.net, and we will tell you when the app is ready.</p>
+        <ul class="facts">
+          <li><strong>Starting in the DC area.</strong> Washington, DC, the Maryland suburbs and Northern Virginia.</li>
+          <li><strong>Coming in 2027.</strong> Join the waitlist to hear when the app is ready.</li>
+          <li><strong>Early testing.</strong> Test invites go through Apple TestFlight or Google Play.</li>
+        </ul>
+      </div>
+    </div>
+    <div class="wrap">
+    <ul class="shots" aria-label="pmatch screens">
+      <li><figure><img src="/apps/assets/pmatch-browse.webp" width="600" height="1304" alt="pmatch Browse screen showing a nearby player at level 3.5, with Not now and Yes buttons" loading="lazy" decoding="async"><figcaption>Browse: players near you</figcaption></figure></li>
+      <li><figure><img src="/apps/assets/pmatch-matches.webp" width="600" height="1304" alt="pmatch Matches screen listing players and a check-in question about a game" loading="lazy" decoding="async"><figcaption>Matches: games and check-ins</figcaption></figure></li>
+      <li><figure><img src="/apps/assets/pmatch-level.webp" width="600" height="1304" alt="pmatch level screen asking what level you play at, with options from 2.0 to 4.5" loading="lazy" decoding="async"><figcaption>Your level</figcaption></figure></li>
+    </ul>
+    </div>
+  </section>
+  <div class="bands-end" aria-hidden="true"></div>
+</main>
+<footer>
+  <p class="actions">
+    <a class="book-btn" href="/book/">Book a call</a>
+    <a class="login-btn" href="/portals/client/login/">Client login</a>
+    <a class="pricing-btn" href="/contact/">Contact us</a>
+  </p>
+  <nav id="socials" class="social" hidden aria-label="B-Tuff on social media">
+    <noscript>
+      <ul class="social-list">
+        <li><a class="noscript-label" href="https://www.instagram.com/btuffllc/" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+        <li><a class="noscript-label" href="https://www.facebook.com/people/B-Tuff-LLC/61597159070510/" target="_blank" rel="noopener noreferrer">Facebook</a></li>
+        <li><a class="noscript-label" href="https://www.youtube.com/@btuffllc" target="_blank" rel="noopener noreferrer">YouTube</a></li>
+        <li><a class="noscript-label" href="https://rumble.com/c/c-7992626" target="_blank" rel="noopener noreferrer">Rumble</a></li>
+        <li><a class="noscript-label" href="https://www.alignable.com/shelburne-vt/b-tuff-llc" target="_blank" rel="noopener noreferrer">Alignable</a></li>
+      </ul>
+    </noscript>
+  </nav>
+  <p class="offices"><span class="pm-loc">Shelburne, VT</span> &middot; Serving Northern New York and New England</p>
+  <p class="legal pm-credit"><a href="https://plinymiller.com/" rel="noopener">Pliny Miller Design</a> · a <a class="pm-btuff-company" href="https://b-tuff.co/" rel="noopener" aria-label="B-Tuff Company"><img class="btuff-logo" src="/btuff-logo-white.svg" alt="B-Tuff" width="69" height="8"> company</a> &middot; <span class="copy">&copy; 2026 B-Tuff LLC</span></p>
+    <p class="legal"><a href="/privacy/">Privacy</a></p>
+</footer>
+<!-- Set enabled to true to show a platform once its @btuffllc account is live. Also add that URL to Organization.sameAs above. -->
+<script type="application/json" id="socials-config">
+[
+  {"platform": "Instagram", "url": "https://www.instagram.com/btuffllc/", "enabled": true},
+  {"platform": "TikTok", "url": "https://www.tiktok.com/@btuffllc", "enabled": false},
+  {"platform": "X", "url": "https://x.com/btuffllc", "enabled": false},
+  {"platform": "Facebook", "url": "https://www.facebook.com/people/B-Tuff-LLC/61597159070510/", "enabled": true},
+  {"platform": "YouTube", "url": "https://www.youtube.com/@btuffllc", "enabled": true},
+  {"platform": "Rumble", "url": "https://rumble.com/c/c-7992626", "enabled": true},
+  {"platform": "Alignable", "url": "https://www.alignable.com/shelburne-vt/b-tuff-llc", "enabled": true}
+]
+</script>
+<script src="/socials.js"></script>
+<script src="/menu.js"></script>
+
+</body>
+</html>
